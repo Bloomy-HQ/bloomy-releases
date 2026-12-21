@@ -1,0 +1,2 @@
+# bloomy-releases
+Bloomy installers
